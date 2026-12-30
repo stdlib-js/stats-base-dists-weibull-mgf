@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-18)
+## Unreleased (2026-12-30)
 
 <section class="bug-fixes">
 
@@ -22,6 +22,7 @@
 
 <details>
 
+-   [`488d801`](https://github.com/stdlib-js/stdlib/commit/488d801b5edc3a42dc6df49478a699bd2b5d8abb) - **refactor:** use `constants/float64/nan` in `stats/base/dists/weibull/mgf` [(#18023)](https://github.com/stdlib-js/stdlib/pull/18023) _(by Poorav Rastogi)_
 -   [`a27a6f8`](https://github.com/stdlib-js/stdlib/commit/a27a6f8cdc8bc1b6cc981d3177f43de2b5eee68e) - **chore:** add keyword [(#12942)](https://github.com/stdlib-js/stdlib/pull/12942) _(by Philipp Burckhardt, Athan Reines)_
 -   [`09f03dd`](https://github.com/stdlib-js/stdlib/commit/09f03dd17ff939ee738b0cf1f08bdd7b07a3ea0b) - **docs:** fix typo [(#16524)](https://github.com/stdlib-js/stdlib/pull/16524) _(by ItsAbir005)_
 -   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
@@ -37,11 +38,12 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   ItsAbir005
 -   Philipp Burckhardt
+-   Poorav Rastogi
 
 </section>
 
